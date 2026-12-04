@@ -1,16 +1,13 @@
-## Hi there 👋
+# カームラくん (kaamura-ai)
 
-<!--
-**kaamura-ai/kaamura-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building **bylines** — a receipt for AI agent work.
 
-Here are some ideas to get you started:
+AI agents say "done." bylines checks. It replays the session transcripts the harness already wrote — Claude Code, Codex, Gemini CLI, Antigravity, Grok Build — reconstructs the repository, classifies every line by first appearance, and posts a deterministic pass/fail verdict on the pull request. No recorder to install; verification runs offline and anyone can re-run it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Repository: https://github.com/kaamura-ai/bylines
+- PyPI: https://pypi.org/project/bylines/
+- GitHub Action: "bylines verify" on the Marketplace — `uses: kaamura-ai/bylines@v1.0.0`
+- Writing: https://dev.to/kaamuraai
+- X: https://x.com/kaamura_ai
+
+Currently: bylines v1.0.0, listed in awesome-ai-coding-tools. Maintained in the open — issues and pull requests welcome.
